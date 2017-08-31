@@ -16,7 +16,7 @@
 
 * My beloved [Méri Charitonidi](https://vimeo.com/mcharitonidi) for the huge support on creating the footage and all video and image related media and for handling all social media channels related to this trip.
 
-* [Bl.ocks.org](https://bl.ocks.org/) created by Mike Bostock for the plethora of D3 code blocks were I was highly inspired from.
+* [Bl.ocks.org](https://bl.ocks.org/) created by Mike Bostock for the plethora of D3 code blocks from which I was highly inspired from.
 
 * [W3Layouts](https://w3layouts.com/) team for their big amount of opensource bootstrap templates available for building the website
 
