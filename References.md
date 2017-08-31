@@ -22,6 +22,6 @@
 
 * [Trello](https://trello.com) web-based project management application. It helped a lot when trying to manage the time and tasks for the execusion of this project.
 
-* [OpenWeatherMap](https://openweathermap.org/) opensource API. Whithout it, there wouldn't be any weather data visualization.
+* [OpenWeatherMap](https://openweathermap.org/) opensource API. Whithout it, there wouldn't be any weather visualization.
 
 * [TurboClient](https://play.google.com/store/apps/details?id=turbo.client) FTP client mobile app. It has been used while on the trip to correct some errors on the coordinates file for the **"Realtime map"**.
