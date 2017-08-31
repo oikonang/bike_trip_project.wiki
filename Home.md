@@ -8,4 +8,4 @@ Here, you may find interesting information concerning *technical documentation*,
 
 > * In case you want to use the already **parsed data** for your own visualizations or if you want to check code use for each visualization on the website, you may find it [here](https://github.com/oikonang/bike_trip_project/tree/master/d3_visualizations).
 
-> **Enjoy!** 
+### Enjoy!
