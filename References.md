@@ -4,7 +4,7 @@
 
 * [Ryan Baumann](https://github.com/ryanbaumann/Strava-Stream-to-CSV) for the Strava-to-CSV Python script
 
-* [Zev Ross](http://zevross.com/blog/2014/12/09/use-d3-to-gradually-reveal-points-on-a-leaflet-web-map/) for his inspiratinal article on how to move a point on a leaflet map.
+* [Zev Ross](http://zevross.com/blog/2014/12/09/use-d3-to-gradually-reveal-points-on-a-leaflet-web-map/) for his inspiratoinal article on how to move a point on a leaflet map.
 
 * [Ben Christensen](http://bl.ocks.org/benjchristensen/2657838) for his code on how to move a vertical line on a D3 linegraph on mouse move.
 
