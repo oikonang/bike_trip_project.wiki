@@ -6,6 +6,6 @@ Here, you may find interesting information concerning *technical documentation*,
 
 > * In case you want to download the **raw data** collected and parse it yourself, you may find it [here](https://github.com/oikonang/bike_trip_project/tree/master/data_manging/python_data) The only one missing is the sleep related data which has been manually created and hasn't been parsed.
 
-> * In case you want to use the already **parsed data** for your own visualizations or if you want to check code use for each visualization on the website, you may find it [here](https://github.com/oikonang/bike_trip_project/tree/master/d3_visualizations).
+> * In case you want to use the already **parsed data** for your own visualizations or if you want to check the code used for each visualization on the website, you may find it [here](https://github.com/oikonang/bike_trip_project/tree/master/d3_visualizations).
 
 ### Enjoy!
