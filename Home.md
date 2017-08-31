@@ -1,5 +1,5 @@
 #### Welcome to the bike_trip_project wiki!
 
-Here, you may find interesting information concerning **technical documentation**, methodology and references related to this project.
+Here, you may find interesting information concerning *technical documentation*, *methodology*, *references*, etc related to this project. Use the **table of contents** on the *right* to navigate to the section related to what you are looking for.
 
-> Enjoy! 
+> **Enjoy!** 
