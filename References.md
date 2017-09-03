@@ -1,3 +1,5 @@
+I wouldn't name this sector references as I didn't use any methodology specified in any scientific paper or book. I would better name it *Special Thanks* referring to all those guys who contributed directly or indirectly, for the execution of this project.
+
 * [Mike Bostock](https://en.wikipedia.org/wiki/Mike_Bostock) for his huge contribution of creating [D3.js](https://en.wikipedia.org/wiki/D3.js).
 
 * [Manuel Bär](https://github.com/JoranBeaufort/Leaflet.windbarb) for his wonderful leaflet.windbarb javascript plugin for the wind icons you see on the "Interactive biking map".
