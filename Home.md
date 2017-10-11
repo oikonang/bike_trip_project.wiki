@@ -1,5 +1,5 @@
 #### Welcome to "The Bike Trip Project" **wiki**!
-```python
+```latex
 $$
 \begin{bmatrix}STW\_log \\ STW\_calc \end{bmatrix} = \begin{bmatrix}1&  0\\1 &  0\end{bmatrix}\begin{bmatrix}x \\ \dot x \end{bmatrix}$$
 ```
