@@ -1,7 +1,8 @@
 #### Welcome to "The Bike Trip Project" **wiki**!
+```
 $$
 \begin{bmatrix}STW\_log \\ STW\_calc \end{bmatrix} = \begin{bmatrix}1&  0\\1 &  0\end{bmatrix}\begin{bmatrix}x \\ \dot x \end{bmatrix}$$
-
+```
 Here, you may find interesting information concerning *technical documentation*, *methodology*, *references*, etc related to this project. Use the **table of contents** on the *right* to navigate to the section related to what you are looking for.
 
 > * In case you want to check or use the **open-source code** related to any of the sections you read on the wiki, navigate to the **<> Code** tab on top of this page.
