@@ -1,6 +1,6 @@
 #### Welcome to "The Bike Trip Project" **wiki**!
 ```python
-from numpy import math
+--> 144         sigmas[0] = x
 ```
 ```
 ValueError: could not broadcast input array from shape (2,1) into shape (2) in UKF
