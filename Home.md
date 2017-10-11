@@ -1,5 +1,7 @@
 #### Welcome to "The Bike Trip Project" **wiki**!
-
+python```
+ValueError: could not broadcast input array from shape (2,1) into shape (2) in UKF
+```
 Here, you may find interesting information concerning *technical documentation*, *methodology*, *references*, etc related to this project. Use the **table of contents** on the *right* to navigate to the section related to what you are looking for.
 
 > * In case you want to check or use the **open-source code** related to any of the sections you read on the wiki, navigate to the **<> Code** tab on top of this page.
